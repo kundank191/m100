@@ -63,6 +63,7 @@ export const ORGANIZATION_JSON_LD = {
     'PG Management Software',
     'Internal Tools and Dashboards',
     'Custom Web Applications',
+    'Farm and event venues',
   ],
 
   contactPoint: {
@@ -126,6 +127,7 @@ export const PROFESSIONAL_SERVICE_JSON_LD = {
     'Operational systems for rent, fleet, and daily work',
     'PG Management Software',
     'Fleet Management Software',
+    'Google Business Profile and Meta leads for farm and event venues',
   ],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',

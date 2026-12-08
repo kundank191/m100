@@ -8,6 +8,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "tsc --noEmit",
+    "test": "node --test scripts/vanveda-farm.test.mjs",
     "clean": "rimraf .next dist"
   },
   "dependencies": {

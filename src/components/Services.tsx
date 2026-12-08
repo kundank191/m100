@@ -12,7 +12,7 @@ const WAYS = [
     n: '01',
     title: 'Get more customers without wasting ad spend',
     body: 'We run Google and Meta ads and fix the pages so more visitors become buyers.',
-    bestFor: 'Businesses that want predictable leads and orders.',
+    bestFor: 'Businesses that want predictable leads and orders, including farm venues in India.',
     cta: 'Explore growth systems',
     href: '/?topic=growth#contact',
   },

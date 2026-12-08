@@ -4,7 +4,9 @@
  */
 
 import React from 'react';
+import Link from 'next/link';
 import { PROOF_ITEMS } from '@/data/proofData';
+import { VANVEDA_FARM, farmHeadlines, farmLead } from '@/data/vanvedaFarm';
 
 function columnClass(index: number) {
   const classes = ['flex h-full flex-col py-8 md:px-6 xl:px-7 border-white/10'];
@@ -138,10 +140,42 @@ export default function Proof() {
           ))}
         </div>
 
+        <div id="vanveda" className="mt-12 border-t border-white/10 pt-10">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+            <div>
+              <span className="proof-kicker text-xs font-mono font-bold uppercase tracking-widest block mb-4">
+                Farm venues in India
+              </span>
+              <h3 className="text-2xl sm:text-3xl font-bold font-display text-white tracking-tight">
+                {VANVEDA_FARM.name}, {VANVEDA_FARM.place}
+              </h3>
+              <p className="mt-4 text-base text-slate-400 leading-relaxed">{farmLead()}</p>
+              <Link
+                href={VANVEDA_FARM.href}
+                className="mt-6 inline-flex text-base font-semibold text-teal-300 hover:text-white"
+              >
+                See performance and screenshots
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+              {farmHeadlines().map((item) => (
+                <div key={item.unit}>
+                  <p className="proof-stat whitespace-nowrap text-3xl font-extrabold font-display tracking-tight leading-none">
+                    {item.stat}
+                  </p>
+                  <p className="mt-2 text-sm font-semibold text-white">{item.unit}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
         <p className="mt-8 text-sm text-slate-500 leading-relaxed max-w-3xl">
           Every chart uses the same zero baseline, so the shapes can be compared. Lead, ROAS, and click series are
           calculated from exported daily ad reports. A blank purchase ROAS counts as zero return. Mylo's line
-          illustrates the published ramp from 20 to 1,000+ orders a day.
+          illustrates the published ramp from 20 to 1,000+ orders a day. Vanveda Farm is separate from those four
+          charts. Its totals come from the Meta campaign export and the Google Business Profile export on 8 December
+          2026. A WhatsApp conversation there is not a booking.
         </p>
       </div>
     </section>

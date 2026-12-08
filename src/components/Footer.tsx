@@ -54,6 +54,11 @@ export default function Footer() {
                 </a>
               </li>
               <li>
+                <Link href="/case-studies/vanveda-farm" className="hover:text-teal-400 transition-colors">
+                  Vanveda Farm
+                </Link>
+              </li>
+              <li>
                 <Link href="/about" className="hover:text-teal-400 transition-colors">
                   About
                 </Link>

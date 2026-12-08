@@ -6,6 +6,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { PROOF_ITEMS } from '@/data/proofData';
+import { VANVEDA_FARM, farmHeadlines, farmLead } from '@/data/vanvedaFarm';
 
 const ENGINEERING = [
   {
@@ -19,6 +20,8 @@ const ENGINEERING = [
 ];
 
 export default function About() {
+  const farm = farmHeadlines()[0];
+
   return (
     <section id="about" className="relative pt-28 sm:pt-32 pb-16 sm:pb-24 overflow-hidden bg-[#070b14]">
       <div className="absolute top-1/3 left-1/4 w-[300px] h-[300px] ambient-glow-cyan opacity-20 -z-10 pointer-events-none" />
@@ -54,6 +57,22 @@ export default function About() {
                 <p className="mt-3 text-base text-slate-300 leading-relaxed">{item.detail}</p>
               </article>
             ))}
+            <article className="border-t border-white/10 py-6 sm:col-span-2">
+              <p className="text-sm font-mono font-bold uppercase tracking-[0.14em] text-slate-400">
+                Farm venue, {VANVEDA_FARM.place}
+              </p>
+              <p className="mt-3 text-4xl sm:text-5xl font-extrabold font-display tracking-tight text-white leading-none">
+                {farm.stat}
+              </p>
+              <p className="mt-2 text-base font-semibold text-white">{farm.unit}</p>
+              <p className="mt-3 text-base text-slate-300 leading-relaxed">{farmLead()}</p>
+              <Link
+                href={VANVEDA_FARM.href}
+                className="mt-4 inline-flex text-sm font-semibold text-teal-400 hover:text-teal-300"
+              >
+                Performance and screenshots
+              </Link>
+            </article>
           </div>
         </div>
 

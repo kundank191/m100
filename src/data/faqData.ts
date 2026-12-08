@@ -170,7 +170,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'Who do you work with?',
     answer:
-      'Growing businesses that want more customers or less daily manual work. That includes teams that want predictable leads and orders, clinics and high-ticket or B2B teams losing leads to slow replies, and PG, co-living, and fleet operators. We work in the UK, the US, and India.',
+      'Growing businesses that want more customers or less daily manual work. That includes teams that want predictable leads and orders, clinics and high-ticket or B2B teams losing leads to slow replies, PG, co-living, and fleet operators, and farm and event venues in India. We work in the UK, the US, and India.',
   },
   {
     question: 'How does your process work?',
