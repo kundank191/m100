@@ -59,8 +59,12 @@ export default function KeywordsPage() {
       </p>
 
       <div className="mb-6 relative max-w-md">
-        <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-500" />
+        <label htmlFor="keyword-filter" className="sr-only">
+          Filter keywords
+        </label>
+        <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-500" aria-hidden="true" />
         <input
+          id="keyword-filter"
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
@@ -133,10 +137,11 @@ export default function KeywordsPage() {
       </p>
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 mb-6">
         <div className="lg:col-span-1">
-          <label className="block text-[10px] font-mono text-slate-500 uppercase mb-1.5 font-bold">
+          <label htmlFor="focus-keyword" className="block text-[10px] font-mono text-slate-500 uppercase mb-1.5 font-bold">
             Focus keyword
           </label>
           <input
+            id="focus-keyword"
             type="text"
             value={focusKeyword}
             onChange={(e) => setFocusKeyword(e.target.value)}
@@ -144,10 +149,11 @@ export default function KeywordsPage() {
           />
         </div>
         <div className="lg:col-span-2">
-          <label className="block text-[10px] font-mono text-slate-500 uppercase mb-1.5 font-bold">
+          <label htmlFor="draft-text" className="block text-[10px] font-mono text-slate-500 uppercase mb-1.5 font-bold">
             Draft text
           </label>
           <textarea
+            id="draft-text"
             rows={5}
             value={checkText}
             onChange={(e) => setCheckText(e.target.value)}

@@ -34,7 +34,7 @@ export default function BlogIndexPage() {
         for businesses in India.
       </p>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        {posts.map((item) => (
+        {posts.map((item, index) => (
           <Link
             key={item.slug}
             href={`/blog/${item.slug}`}
@@ -45,6 +45,7 @@ export default function BlogIndexPage() {
                 src={item.coverImage.src}
                 alt={item.coverImage.alt}
                 fill
+                priority={index === 0}
                 className="object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                 sizes="(max-width: 768px) 100vw, 50vw"
               />

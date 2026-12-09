@@ -4,10 +4,8 @@
  */
 
 import React from 'react';
-import Link from 'next/link';
 import { ProductDetail } from '@/types';
 import { Activity, ArrowRight, ExternalLink, Home, Truck } from 'lucide-react';
-import { VANVEDA_FARM, farmLead } from '@/data/vanvedaFarm';
 
 interface ProductsProps {
   products: ProductDetail[];
@@ -70,32 +68,6 @@ export default function Products({ products }: ProductsProps) {
         </div>
 
         <div id="products-grid" className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch">
-          <Link
-            id="product-card-vanveda"
-            href={VANVEDA_FARM.href}
-            className="lg:col-span-3 group grid grid-cols-1 md:grid-cols-5 overflow-hidden rounded-2xl glass-panel glass-panel-hover"
-          >
-            <span className="md:col-span-2 flex items-center bg-white">
-              <img
-                src={VANVEDA_FARM.shots[0].src}
-                alt=""
-                width={VANVEDA_FARM.shots[0].width}
-                height={VANVEDA_FARM.shots[0].height}
-                className="h-auto w-full"
-              />
-            </span>
-            <span className="md:col-span-3 flex flex-col p-6 sm:p-8">
-              <span className="section-chip w-fit mb-4">Hero customer</span>
-              <h2 className="text-xl font-bold font-display text-white group-hover:text-teal-300 transition-colors">
-                {VANVEDA_FARM.name}
-              </h2>
-              <p className="mt-3 text-base text-slate-400 leading-relaxed max-w-xl">{farmLead()}</p>
-              <span className="mt-6 inline-flex items-center gap-2 text-base font-semibold text-teal-400">
-                Read the case study
-                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
-              </span>
-            </span>
-          </Link>
           {ordered.map((product) => {
             const card = CARDS[product.id];
             const Icon = ICONS[product.icon as keyof typeof ICONS] ?? Activity;

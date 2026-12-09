@@ -642,11 +642,19 @@ html[data-theme="light"] [class*="text-blue-3"],
 html[data-theme="light"] [class*="text-blue-4"] {
   color: #1e40af !important;
 }
+html[data-theme="light"] .text-amber-200,
+html[data-theme="light"] .text-amber-200\/90,
 html[data-theme="light"] .text-amber-300,
 html[data-theme="light"] .text-amber-400,
+html[data-theme="light"] [class*="text-amber-2"],
 html[data-theme="light"] [class*="text-amber-3"],
 html[data-theme="light"] [class*="text-amber-4"] {
-  color: #b45309 !important;
+  color: #92400e !important;
+}
+
+/* slate-950/50 over the light page is mid-gray, too close to the dark teal remap. */
+html[data-theme="light"] tr.bg-slate-950\/50 {
+  background-color: #e7eef5 !important;
 }
 html[data-theme="light"] .text-emerald-300,
 html[data-theme="light"] .text-emerald-400,

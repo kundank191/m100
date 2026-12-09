@@ -47,20 +47,15 @@ export default function ProductDetailComponent({ product }: ProductDetailProps) 
             <p className="text-slate-400 leading-relaxed mb-8">{product.description}</p>
 
             {isHealth && (
-              <div className="mb-8 space-y-3">
-                <div className="p-4 rounded-xl border border-amber-500/20 bg-amber-500/5 text-xs text-amber-200/90 leading-relaxed">
-                  <strong className="text-amber-300">Disclaimer:</strong> GluCare is a health-tech product for evaluation and self-management support. It is not a medical device, does not provide clinical diagnoses, and should not be used as a substitute for professional medical advice.
-                </div>
-                <p className="text-[11px] text-slate-500 leading-relaxed">
-                  *~94% accuracy refers to internal testing on sample meals/meter photos with a vision model, not a published clinical study or guaranteed real-world performance.
-                </p>
-              </div>
+              <p className="mb-8 text-[11px] text-slate-500 leading-relaxed">
+                *~94% accuracy refers to internal testing on sample meals/meter photos with a vision model, not a published clinical study or guaranteed real-world performance.
+              </p>
             )}
 
             <div className="mb-8">
-              <h4 className="text-xs font-mono text-slate-500 uppercase font-bold tracking-wider mb-3">
+              <p className="text-xs font-mono text-slate-500 uppercase font-bold tracking-wider mb-3">
                 Engineered Core Stack
-              </h4>
+              </p>
               <div className="flex flex-wrap gap-2">
                 {product.techStack.map((tech) => (
                   <span
@@ -74,9 +69,9 @@ export default function ProductDetailComponent({ product }: ProductDetailProps) 
             </div>
 
             <div className="space-y-4">
-              <h4 className="text-xs font-mono text-slate-500 uppercase font-bold tracking-wider">
+              <p className="text-xs font-mono text-slate-500 uppercase font-bold tracking-wider">
                 {isPublicDemo ? 'What You Can Explore' : 'What You Get'}
-              </h4>
+              </p>
               {product.benefits.map((benefit, idx) => {
                 const [title, desc] = benefit.split(':');
                 return (
@@ -159,13 +154,13 @@ export default function ProductDetailComponent({ product }: ProductDetailProps) 
         </div>
 
         <div className="border-t border-white/5 pt-8 sm:pt-10">
-          <h3 className="text-xs font-mono font-bold text-slate-500 uppercase tracking-wider mb-8">
+          <h2 className="text-xs font-mono font-bold text-slate-500 uppercase tracking-wider mb-8">
             Core Capabilities
-          </h3>
+          </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {product.features.map((feature) => (
               <div key={feature.title} className="rounded-xl glass-panel p-6">
-                <h4 className="text-base font-bold font-display text-white mb-2">{feature.title}</h4>
+                <h3 className="text-base font-bold font-display text-white mb-2">{feature.title}</h3>
                 <p className="text-base text-slate-400 leading-relaxed">{feature.desc}</p>
               </div>
             ))}

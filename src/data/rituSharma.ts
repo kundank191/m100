@@ -14,8 +14,8 @@ export const RITU_SHARMA = {
   linkedin: 'https://www.linkedin.com/in/ritu-sharma-91b46446/',
   photo: {
     src: '/team/ritu-sharma.webp',
-    width: 320,
-    height: 310,
+    width: 800,
+    height: 775,
     alt: 'Ritu Sharma',
   },
   lead: 'Ritu leads the ads. 15+ years on Google Ads, Meta ads, and SEO, from global brand accounts to ecommerce.',

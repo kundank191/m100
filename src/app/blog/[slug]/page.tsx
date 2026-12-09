@@ -166,7 +166,7 @@ export default async function BlogPostPage({ params }: Props) {
                     href={post.coverImage.creditUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-teal-500/90 hover:underline"
+                    className="text-teal-500/90 underline underline-offset-2 hover:text-teal-300"
                   >
                     {post.coverImage.credit}
                   </a>

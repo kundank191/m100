@@ -53,10 +53,6 @@ export const HOME_QUESTIONS: HomeQuestion[] = [
         label: '7-14 days',
         text: 'Ad funnels and website/WhatsApp lead agents go live.',
       },
-      {
-        label: '3-6 weeks',
-        text: 'A custom system for property, fleet, or your workflow is in production.',
-      },
     ],
   },
   {

@@ -14,7 +14,7 @@ export default function Logo({ className }: LogoProps) {
     <div className={`flex items-center gap-2.5 ${className ?? ''}`}>
       <img
         src="/favicon.svg"
-        alt="Mach100 Tech Solutions logo"
+        alt=""
         className="h-9 w-9 sm:h-10 sm:w-10 shrink-0 rounded-lg shadow-lg shadow-teal-500/20"
         draggable={false}
         width={40}
@@ -25,7 +25,7 @@ export default function Logo({ className }: LogoProps) {
           Mach100
         </span>
         <span className="text-[10px] sm:text-xs block font-mono text-teal-400 font-semibold tracking-widest uppercase">
-          Tech Solutions
+          {' '}Tech Solutions
         </span>
       </div>
     </div>
