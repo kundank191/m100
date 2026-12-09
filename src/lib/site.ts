@@ -7,7 +7,7 @@ export const SITE_URL = 'https://mach100.in';
 export const SITE_NAME = 'Mach100 Tech Solutions';
 /** ~155 chars - used in SERP snippet under the blue title */
 export const SITE_DESCRIPTION =
-  'We build systems that bring in more customers and handle the daily work for you.';
+  'We help you get more enquiries, more bookings, and more customers - every month.';
 
 export const SITE_TITLE_HOME = 'Mach100 | More Customers. Zero Manual Operations';
 

@@ -181,7 +181,7 @@ export default function Contact() {
             Book an audit
           </h2>
           <p className="text-slate-400 text-base leading-relaxed">
-            Tell us what you want to grow or automate. We reply within 24 hours.
+            Tell us what you want to grow. We reply within 24 hours.
           </p>
         </div>
 
@@ -198,7 +198,7 @@ export default function Contact() {
                   <Mail className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="text-base font-semibold text-slate-200">Email Us</h4>
+                  <h4 className="text-base font-semibold text-slate-200">Email us</h4>
                   <a
                     href={`mailto:${CONTACT_EMAIL}`}
                     className="text-base text-teal-400 hover:underline mt-1 block"
@@ -212,8 +212,11 @@ export default function Contact() {
               <div className="rounded-xl border border-white/5 bg-slate-950/40 p-4 space-y-2">
                 <p className="text-base font-semibold text-slate-200">What to include</p>
                 <ul className="text-base text-slate-400 space-y-1.5 list-disc list-inside leading-relaxed">
-                  <li>Growth (ads &amp; conversion), operations (AI agents), or both</li>
-                  <li>Your website or the workflow that takes the most time</li>
+                  <li>
+                    What you want: more customers (ads &amp; Google/WhatsApp), faster lead replies (AI agents),
+                    operations that run themselves, or a mix
+                  </li>
+                  <li>Your website, or the part of your day that eats the most time</li>
                   <li>Rough timeline</li>
                 </ul>
               </div>

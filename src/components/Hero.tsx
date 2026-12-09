@@ -43,7 +43,7 @@ export default function Hero() {
             id="hero-subheadline"
             className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto mb-8 leading-relaxed font-normal"
           >
-            We build systems that bring in more customers and handle the daily work for you.
+            We help you get more enquiries, more bookings, and more customers - every month.
           </p>
 
           <HeroCTAs />

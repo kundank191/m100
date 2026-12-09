@@ -10,17 +10,17 @@ const STEPS = [
   {
     n: '01',
     title: 'Before',
-    desc: 'We look at your ads, site, and current workflow.',
+    desc: 'We review your ads, Google presence, website and how leads reach you today.',
   },
   {
     n: '02',
     title: 'On the call (15 mins)',
-    desc: 'We show you the exact leaks.',
+    desc: 'We show you exactly where customers are slipping away, and what to fix first.',
   },
   {
     n: '03',
     title: 'After',
-    desc: 'If it makes sense, you get a clear scope. No obligation.',
+    desc: "If it's a fit, you get a clear scope and next steps. No obligation.",
   },
 ];
 
@@ -36,7 +36,7 @@ export default function HowWeWork() {
               The Audit
             </span>
             <h2 className="text-3xl sm:text-5xl font-bold font-display text-white tracking-tight leading-[1.1]">
-              Find where you&apos;re losing customers or wasting hours
+              Find where you&apos;re losing customers - and get a plan to fix it
             </h2>
           </div>
 
@@ -62,7 +62,7 @@ export default function HowWeWork() {
               <ArrowRight className="w-4 h-4 text-slate-950" aria-hidden="true" />
             </a>
             <p className="mt-4 max-w-md text-base text-slate-400 leading-relaxed">
-              Tell us what you want to grow or automate. We reply within 24 hours.
+              Tell us what you want to grow. We reply within 24 hours.
             </p>
           </div>
         </div>

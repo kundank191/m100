@@ -49,6 +49,11 @@ export default function Footer() {
                 </a>
               </li>
               <li>
+                <Link href="/products" className="hover:text-teal-400 transition-colors">
+                  Products
+                </Link>
+              </li>
+              <li>
                 <Link href="/case-studies" className="hover:text-teal-400 transition-colors">
                   Case Studies
                 </Link>

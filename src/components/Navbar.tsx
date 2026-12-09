@@ -19,7 +19,6 @@ export default function Navbar() {
 
   const navItems = [
     { label: 'Services', href: '/#services' },
-    { label: 'Products', href: '/products' },
     { label: 'Case Studies', href: '/case-studies' },
     { label: 'About', href: '/about' },
   ] as const;
