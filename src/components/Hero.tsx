@@ -35,15 +35,15 @@ export default function Hero() {
             id="hero-heading"
             className="text-4xl sm:text-5xl lg:text-6xl font-extrabold font-sans tracking-tight text-white leading-[1.05] mb-5"
           >
-            More Customers.
-            <span className="block">Zero Manual Operations.</span>
+            More Enquiries,
+            <span className="block">More Bookings and More Customers.</span>
           </h1>
 
           <p
             id="hero-subheadline"
             className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto mb-8 leading-relaxed font-normal"
           >
-            We help you get more enquiries, more bookings, and more customers - every month.
+            We make sure the right people find you, choose you, and book you.
           </p>
 
           <HeroCTAs />

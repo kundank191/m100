@@ -7,9 +7,9 @@ export const SITE_URL = 'https://mach100.in';
 export const SITE_NAME = 'Mach100 Tech Solutions';
 /** ~155 chars - used in SERP snippet under the blue title */
 export const SITE_DESCRIPTION =
-  'We help you get more enquiries, more bookings, and more customers - every month.';
+  'We make sure the right people find you, choose you, and book you.';
 
-export const SITE_TITLE_HOME = 'Mach100 | More Customers. Zero Manual Operations';
+export const SITE_TITLE_HOME = 'Mach100 | More Enquiries, More Bookings and More Customers';
 
 /** BreadcrumbList JSON-LD helper for inner pages */
 export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
