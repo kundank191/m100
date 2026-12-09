@@ -1,162 +1,56 @@
-# 1. Navigation
+# Vanveda Farm: from an empty account to 633 WhatsApp leads in 54 days
 
-* **Brand Logo:** `Mach100`
-* **Nav Links:**
-* `Services`
-* `Products`
-* `Case Studies`
-* `About`
+How a Gurgaon farm venue went from zero online enquiries to a steady stream of booked-intent WhatsApp chats - in 54 days, at Rs 46 a lead.
 
+[IMAGE: Hero shot of Vanveda Farm venue]
 
-* **CTA Button:** `Book an audit`
+## The client
+Vanveda Farm is a farm venue in Gurgaon that hosts events and functions. Like most venues, it earns on bookings, not on clicks or page views - so the number that matters is how many real enquiries turn into events.
 
----
+Mach100 ran the full engagement: the WhatsApp ad campaign and the Google Business Profile. The work was led by Ritu Sharma.
 
-# 2. Hero Section
+## The challenge
+When we started, the venue was effectively invisible online.
 
-* **Eyebrow:** `For Growing Businesses & Funded Startups`
-* **H1:**
-# More Customers.
+- From July through September 2026, the Google listing recorded no calls and no visits. There was no recent activity to build on.
+- The WhatsApp ad account was empty on 16 October 2026, the day the campaign began - no history, no earlier cost to beat.
 
+We were starting from zero on both fronts. That also meant the results below came entirely from the work, with nothing inherited.
 
-# Zero Manual Operations.
+[IMAGE: Google Business Profile interactions chart - flat Jul-Sep, rising Oct, peak Nov]
 
+## What we did
 
-* **Sub-headline:**
-We engineer high-converting acquisition funnels to bring in customers, and deploy autonomous AI agents to qualify leads, collect payments, and run your daily workflows.
-* **Primary Button:** `Book an audit`
-* **Secondary Button:** `See services →`
+**1. Launch WhatsApp ads built for conversations, not clicks**
+We started WhatsApp ads from the empty account on 16 October 2026, designed so an interested person lands straight in a chat with the venue instead of filling a form. Over 54 days the campaign spent Rs 28,935, reached 85,659 people and served 1,67,716 impressions - bringing in 633 WhatsApp leads, about 12 a day, at Rs 46 each.
 
----
+[IMAGE: Meta Ads Manager - WhatsApp campaign totals]
 
-# 3. Proof Metric Chips (4 Columns)
+**2. Build and maintain the Google Business Profile**
+We set up and actively maintained the venue's Google listing so it would surface when people search locally. The listing went from no activity through September to 449 interactions by 8 December 2026 - calls, messages, direction requests and website clicks - rising through October and peaking in November.
 
-| Metric | Detail |
-| --- | --- |
-| **50x** | Daily order scale (20 → 1,000+ orders/day) |
-| **250K** | Daily active users scaled via recommendation systems |
-| **Enterprise** | AI automation & data infrastructure at DoorDash |
-| **Autonomous** | Live production agents shipping today |
+[IMAGE: Google listing / search result for Vanveda Farm]
 
----
+## The results
 
-# 4. 3 Ways to Work Together (The Core Engine)
+| Metric | Result | Window |
+|---|---|---|
+| WhatsApp leads | 0 in September -> 633 | 16 Oct - 8 Dec 2026 |
+| Conversion to booking | 70% of WhatsApp conversations booked | 16 Oct - 8 Dec 2026 |
+| Cost per WhatsApp lead | Rs 46 | 54 days |
+| Amount spent | Rs 28,935 | 16 Oct - 8 Dec 2026 |
+| Pace | ~12 leads a day | 54 days |
+| People reached | 85,659 (from 1,67,716 impressions) | 16 Oct - 8 Dec 2026 |
+| Google interactions | 0 (Jul-Sep) -> 449 | Jul - 8 Dec 2026 |
 
-* **Section Header:** `Services`
-* **H2:** **3 ways to work together**
+[IMAGE: Results summary / stat tiles]
 
-### 01 | Customer Acquisition & Conversion (CRO)
+## Why these were high-quality leads
+A WhatsApp chat from the ad isn't a vanity metric - it's a real person asking about the venue. For Vanveda Farm, 70% of those conversations went on to book, which is why we count chats started rather than clicks. At Rs 46 per conversation and 7 in 10 converting, the cost per actual booking stays low.
 
-Scale customer acquisition without wasting spend on broken funnels.
+## What this means for you
+If your listing is quiet, the useful question isn't "how many clicks" - it's "how many real chats showed up, and how many booked." We can put a quiet listing next to a count of conversations and a cost per booking, the same way we did for Vanveda Farm.
 
-* **What we build:** High-ROAS Google and Meta ad campaigns, interactive web calculators, search visibility, and heatmap-driven A/B tests to lift checkout conversions.
-* **Best for:** Businesses looking to scale leads and orders predictably.
-* `Explore growth systems →`
+[CTA button: Book an audit]
 
-### 02 | 24/7 AI Lead & Speed-to-Lead Agents
-
-Engage every prospect the second they show interest.
-
-* **What we build:** Autonomous Web and WhatsApp agents that answer questions within 15 seconds, qualify buyer budgets, and book meetings directly into your calendar.
-* **Best for:** High-ticket services, clinics, and B2B teams losing leads to slow follow-ups.
-* `Explore AI agents →`
-
-### 03 | Autonomous Operational Systems
-
-Stop running core operations on manual spreadsheets and chat threads.
-
-* **What we build:** Autonomous platforms like **PGPulse** (for property/co-living) and **MFleet** (for driver ledgers & payouts), plus custom agents for repetitive workflows.
-* **Best for:** Operators who want rent runs, driver ledgers, and billing to run themselves.
-* `Explore operational systems →`
-
----
-
-# 5. Live Products (Interactive Demos)
-
-* **Section Header:** `Live Products`
-* **H2:** **Software shipping today**
-
-### PGPulse
-
-* **Category:** `Property, Co-Living & HMOs`
-* **Description:** Autonomous rent collection, tenant onboarding on WhatsApp, vacancy optimization, and digital ledgers.
-* `Try live demo (No login required) →`
-
-### MFleet
-
-* **Category:** `Fleet, Private Hire & Logistics`
-* **Description:** Automated driver rental ledgers, instant payouts, route intelligence, and idle-time anomaly detection.
-* `Request access →`
-
----
-
-# 6. Proof, Not Just Theory (Selected Track Record)
-
-* **Section Header:** `Track Record`
-* **H2:** **Engineered for production scale**
-* **Mylo (Consumer E-Commerce & Community)**
-* **20 → 1,000+ daily orders** scaled in production (50x growth).
-* **100K → 250K Daily Active Users (DAU)** reached.
-* Built the recommendation engines, user personalization pipelines, and rapid A/B testing infrastructure that drove repeat transactions.
-
-
-* **DoorDash (Enterprise Logistics & Food Delivery)**
-* Enabled AI-driven automated workflows.
-* Engineered mission-critical financial data pipelines handling high transaction volume.
-
-
-* **Mach100 Systems (Production AI Deployments)**
-* Built and shipped production agentic systems handling automated ledgers, tenant workflows, and anomaly alerts with minimal human intervention.
-
-
-
----
-
-# 7. About Mach100
-
-* **Section Header:** `About`
-* **H2:** **Silicon Valley engineering discipline meets revenue growth**
-* **Body:**
-Most marketing agencies can't write code, and most dev shops don't understand customer acquisition. Mach100 was founded to bridge both.
-Led by an Ex-DoorDash Data & AI Engineer who scaled e-commerce operations from 20 to 1,000+ daily orders, we build technical acquisition funnels that acquire customers, and autonomous AI agents that run backend operations. Production code only. No endless meetings, no slide decks.
-
----
-
-# 8. How the Audit Call Works
-
-* **Section Header:** `The Audit`
-* **H2:** **Find your growth leaks and operational bottlenecks**
-* **Before:** We review your website, ad funnels, and current operational workflow.
-* **On the call (15 mins):** We identify the exact points where you are losing customer leads or wasting hours on manual tasks.
-* **After:** If there is a clear fit, we provide a concrete scope to fix acquisition and deploy autonomous AI agents. No obligation.
-
----
-
-# 9. Simple Contact Form
-
-* **H2:** **Book an audit**
-* **Subtext:** Tell us what you want to grow or automate. We reply within 24 hours.
-* **Inputs:**
-* `Name *`
-* `Work Email / WhatsApp *`
-* `Website URL`
-* `Primary Goal (Dropdown):`
-* *Get more customers (Ads, SEO, CRO)*
-* *Automate manual operations (AI Agents & Workflows)*
-* *Both*
-
-
-* `Message / Brief Notes`
-
-
-* **Button:** `Book an audit`
-
----
-
-# 10. Footer
-
-* **Logo:** `Mach100`
-* **Tagline:** More customers. Zero manual operations.
-* **Links:** `Services` | `Products` | `Case Studies` | `Privacy` | `Terms`
-* **Direct Contact:** `contact@mach100.in`
-* **Copyright:** `© 2026 Mach100 Tech Solutions Private Limited. All rights reserved.`
+Sources: Meta Ads Manager (WhatsApp campaign), 16 October - 8 December 2026. Google Business Profile interactions, July - 8 December 2026.

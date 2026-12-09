@@ -8,6 +8,8 @@ import dynamic from 'next/dynamic';
 import Hero from '@/components/Hero';
 import Services from '@/components/Services';
 import Proof from '@/components/Proof';
+import HeroCustomer from '@/components/HeroCustomer';
+import RituFace from '@/components/RituFace';
 import CommonQuestions from '@/components/CommonQuestions';
 import HowWeWork from '@/components/HowWeWork';
 import HomeScroll from '@/components/HomeScroll';
@@ -50,6 +52,8 @@ export default function HomePage() {
       <Hero />
       <Services />
       <Proof />
+      <HeroCustomer />
+      <RituFace />
       <CommonQuestions />
       <HowWeWork />
       <Contact />
