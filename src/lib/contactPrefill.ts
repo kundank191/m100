@@ -45,9 +45,10 @@ export function clearContactPrefill(): void {
 }
 
 export const CONTACT_TOPICS = [
-  'Growth (ads & conversion)',
-  'Operations (AI agents)',
-  'Both',
+  'More customers (ads & Google/WhatsApp)',
+  'Faster lead replies (AI agents)',
+  'Operations that run themselves',
+  'A mix',
 ] as const;
 
 export const DEFAULT_CONTACT_SUBJECT = CONTACT_TOPICS[0];
@@ -55,16 +56,16 @@ export const DEFAULT_CONTACT_SUBJECT = CONTACT_TOPICS[0];
 export const PRODUCT_CONTACT_SUBJECT: Record<string, string> = {
   growth: CONTACT_TOPICS[0],
   'growth-agent': CONTACT_TOPICS[1],
-  custom: CONTACT_TOPICS[1],
-  pgpulse: CONTACT_TOPICS[1],
-  mfleet: CONTACT_TOPICS[1],
-  internal: CONTACT_TOPICS[1],
-  glucare: CONTACT_TOPICS[2],
-  other: CONTACT_TOPICS[2],
+  custom: CONTACT_TOPICS[2],
+  pgpulse: CONTACT_TOPICS[2],
+  mfleet: CONTACT_TOPICS[2],
+  internal: CONTACT_TOPICS[2],
+  glucare: CONTACT_TOPICS[3],
+  other: CONTACT_TOPICS[3],
 };
 
 export function prefillForProduct(productId: string): ContactPrefill {
-  const subject = PRODUCT_CONTACT_SUBJECT[productId] ?? CONTACT_TOPICS[2];
+  const subject = PRODUCT_CONTACT_SUBJECT[productId] ?? CONTACT_TOPICS[3];
   if (productId === 'growth' || productId === 'growth-agent') {
     return {
       subject,

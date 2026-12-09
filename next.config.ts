@@ -17,6 +17,9 @@ const nextConfig: NextConfig = {
   experimental: {
     optimizePackageImports: ['lucide-react'],
   },
+  // Put title and description in the first <head> for every client.
+  // Otherwise Next streams those tags into the body, and Lighthouse never sees the description.
+  htmlLimitedBots: /.*/,
   // Smaller modern targets reduce legacy polyfills / TBT
   compiler: {
     removeConsole: process.env.NODE_ENV === 'production' ? { exclude: ['error'] } : false,

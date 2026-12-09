@@ -59,8 +59,12 @@ export default function KeywordsPage() {
       </p>
 
       <div className="mb-6 relative max-w-md">
-        <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-500" />
+        <label htmlFor="keyword-filter" className="sr-only">
+          Filter keywords
+        </label>
+        <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-500" aria-hidden="true" />
         <input
+          id="keyword-filter"
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
@@ -133,10 +137,11 @@ export default function KeywordsPage() {
       </p>
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 mb-6">
         <div className="lg:col-span-1">
-          <label className="block text-[10px] font-mono text-slate-500 uppercase mb-1.5 font-bold">
+          <label htmlFor="focus-keyword" className="block text-[10px] font-mono text-slate-500 uppercase mb-1.5 font-bold">
             Focus keyword
           </label>
           <input
+            id="focus-keyword"
             type="text"
             value={focusKeyword}
             onChange={(e) => setFocusKeyword(e.target.value)}
@@ -144,10 +149,11 @@ export default function KeywordsPage() {
           />
         </div>
         <div className="lg:col-span-2">
-          <label className="block text-[10px] font-mono text-slate-500 uppercase mb-1.5 font-bold">
+          <label htmlFor="draft-text" className="block text-[10px] font-mono text-slate-500 uppercase mb-1.5 font-bold">
             Draft text
           </label>
           <textarea
+            id="draft-text"
             rows={5}
             value={checkText}
             onChange={(e) => setCheckText(e.target.value)}
@@ -176,13 +182,13 @@ export default function KeywordsPage() {
       <div className="flex flex-wrap gap-3">
         <Link
           href="/blog"
-          className="px-5 py-2.5 rounded-full border border-white/10 text-xs font-semibold text-slate-300 hover:text-teal-400 hover:border-teal-500/30"
+          className="px-5 py-2.5 rounded-full border border-teal-400/50 text-xs font-semibold text-teal-400 hover:bg-teal-400/10"
         >
           Write from blog topics
         </Link>
         <Link
           href="/#contact-section"
-          className="px-5 py-2.5 rounded-full bg-teal-500 text-slate-950 text-xs font-bold hover:bg-teal-400"
+          className="px-5 py-2.5 rounded-full bg-teal-400 text-slate-950 text-xs font-bold hover:bg-teal-300"
         >
           Need SEO-ready content shipped?
         </Link>

@@ -4,6 +4,8 @@
  */
 
 import HeroCTAs from '@/components/HeroCTAs';
+import { PROOF_ITEMS } from '@/data/proofData';
+import { VANVEDA_FARM } from '@/data/vanvedaFarm';
 
 /**
  * Server Component - H1 and copy ship in initial HTML for fast LCP.
@@ -33,20 +35,51 @@ export default function Hero() {
 
           <h1
             id="hero-heading"
-            className="text-4xl sm:text-5xl lg:text-6xl font-extrabold font-sans tracking-tight text-white leading-[1.05] mb-5"
+            className="text-center text-[calc(2.25rem*1.05)] sm:text-[calc(3rem*1.05)] lg:text-[calc(3.75rem*1.05)] font-extrabold font-sans tracking-tight text-white leading-[1.1] mb-8"
           >
-            More Customers.
-            <span className="block">Zero Manual Operations.</span>
+            <span className="block">More Enquiries.</span>
+            <span className="block">More Bookings.</span>
+            <span className="block">More Customers.</span>
           </h1>
 
           <p
             id="hero-subheadline"
             className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto mb-8 leading-relaxed font-normal"
           >
-            We build systems that bring in more customers and handle the daily work for you.
+            We make sure the right people find you, choose you, and book you.
           </p>
 
           <HeroCTAs />
+
+          <dl className="mt-12 grid grid-cols-3 max-w-lg mx-auto">
+            {[
+              {
+                value: PROOF_ITEMS.find((item) => item.id === 'astrocoach')?.stat ?? '',
+                label: 'more leads',
+                name: 'AstroCoach',
+              },
+              {
+                value: PROOF_ITEMS.find((item) => item.id === 'valkyre')?.stat ?? '',
+                label: 'purchase ROAS',
+                name: 'Valkyre',
+              },
+              {
+                value: `${VANVEDA_FARM.campaign.conversionPercent}%`,
+                label: 'of enquiries booked',
+                name: VANVEDA_FARM.name,
+              },
+            ].map((stat, index) => (
+              <div key={stat.name} className={index > 0 ? 'border-l border-white/10 px-2 sm:px-5' : 'px-2 sm:px-5'}>
+                <dd className="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">{stat.value}</dd>
+                <dt className="mt-1 text-[11px] sm:text-xs leading-snug text-slate-400">
+                  {stat.label}
+                  <span className="mt-1 block text-[10px] sm:text-[11px] font-mono uppercase tracking-wider text-teal-400/90">
+                    {stat.name}
+                  </span>
+                </dt>
+              </div>
+            ))}
+          </dl>
         </div>
       </div>
     </header>

@@ -4,12 +4,13 @@
  */
 
 export const SITE_URL = 'https://mach100.in';
+export const LINKEDIN_URL = 'https://www.linkedin.com/company/mach-100-tech/home/';
 export const SITE_NAME = 'Mach100 Tech Solutions';
 /** ~155 chars - used in SERP snippet under the blue title */
 export const SITE_DESCRIPTION =
-  'We build systems that bring in more customers and handle the daily work for you.';
+  'We make sure the right people find you, choose you, and book you.';
 
-export const SITE_TITLE_HOME = 'Mach100 | More Customers. Zero Manual Operations';
+export const SITE_TITLE_HOME = 'Mach100 | More Enquiries. More Bookings. More Customers.';
 
 /** BreadcrumbList JSON-LD helper for inner pages */
 export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
@@ -63,6 +64,7 @@ export const ORGANIZATION_JSON_LD = {
     'PG Management Software',
     'Internal Tools and Dashboards',
     'Custom Web Applications',
+    'Farm and event venues',
   ],
 
   contactPoint: {
@@ -73,7 +75,7 @@ export const ORGANIZATION_JSON_LD = {
     availableLanguage: ['English', 'Hindi'],
   },
   alternateName: ['Mach100', 'Mach 100', 'mach100.in'],
-  sameAs: [`${SITE_URL}/`],
+  sameAs: [`${SITE_URL}/`, LINKEDIN_URL],
 };
 
 export const WEBSITE_JSON_LD = {
@@ -126,6 +128,7 @@ export const PROFESSIONAL_SERVICE_JSON_LD = {
     'Operational systems for rent, fleet, and daily work',
     'PG Management Software',
     'Fleet Management Software',
+    'Google Business Profile and Meta leads for farm and event venues',
   ],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',

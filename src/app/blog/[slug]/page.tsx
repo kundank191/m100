@@ -166,7 +166,7 @@ export default async function BlogPostPage({ params }: Props) {
                     href={post.coverImage.creditUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-teal-500/90 hover:underline"
+                    className="text-teal-500/90 underline underline-offset-2 hover:text-teal-300"
                   >
                     {post.coverImage.credit}
                   </a>
@@ -186,7 +186,7 @@ export default async function BlogPostPage({ params }: Props) {
         <p className="text-sm text-slate-400 mb-4">Want this built for your team?</p>
         <Link
           href="/#contact-section"
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-teal-500 text-slate-950 text-xs font-bold hover:bg-teal-400"
+          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-teal-400 text-slate-950 text-xs font-bold hover:bg-teal-300"
         >
           Contact Mach100
           <ArrowRight className="w-4 h-4" />

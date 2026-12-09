@@ -148,6 +148,7 @@ html {
 
 #services,
 #proof,
+#team,
 #audit,
 #common-questions,
 #contact,
@@ -511,14 +512,31 @@ html[data-theme="light"] .hover\:bg-teal-400:hover {
 }
 
 html[data-theme="light"] button.bg-teal-500,
-html[data-theme="light"] a.bg-teal-500 {
+html[data-theme="light"] a.bg-teal-500,
+html[data-theme="light"] button.bg-teal-400,
+html[data-theme="light"] a.bg-teal-400 {
+  color: #ffffff !important;
+}
+
+html[data-theme="light"] button.bg-teal-400,
+html[data-theme="light"] a.bg-teal-400 {
+  background-color: var(--accent) !important;
+}
+
+html[data-theme="light"] a.hover\:bg-teal-300:hover,
+html[data-theme="light"] button.hover\:bg-teal-300:hover {
+  background-color: var(--accent-strong) !important;
   color: #ffffff !important;
 }
 
 html[data-theme="light"] button.bg-teal-500 .text-slate-950,
 html[data-theme="light"] a.bg-teal-500 .text-slate-950,
 html[data-theme="light"] button.bg-teal-500 svg,
-html[data-theme="light"] a.bg-teal-500 svg {
+html[data-theme="light"] a.bg-teal-500 svg,
+html[data-theme="light"] button.bg-teal-400 .text-slate-950,
+html[data-theme="light"] a.bg-teal-400 .text-slate-950,
+html[data-theme="light"] button.bg-teal-400 svg,
+html[data-theme="light"] a.bg-teal-400 svg {
   color: #ffffff !important;
 }
 
@@ -551,6 +569,18 @@ html[data-theme="light"] .shadow-white\/5 {
   border-color: rgba(148, 163, 184, 0.25);
   color: #94a3b8;
   background: transparent;
+}
+
+/* Both icons are rendered so the server and client markup match.
+   The inline theme script sets data-theme before paint. */
+.theme-icon-sun {
+  display: none;
+}
+html[data-theme="dark"] .theme-icon-moon {
+  display: none;
+}
+html[data-theme="dark"] .theme-icon-sun {
+  display: block;
 }
 
 #theme-toggle:hover,
@@ -612,11 +642,19 @@ html[data-theme="light"] [class*="text-blue-3"],
 html[data-theme="light"] [class*="text-blue-4"] {
   color: #1e40af !important;
 }
+html[data-theme="light"] .text-amber-200,
+html[data-theme="light"] .text-amber-200\/90,
 html[data-theme="light"] .text-amber-300,
 html[data-theme="light"] .text-amber-400,
+html[data-theme="light"] [class*="text-amber-2"],
 html[data-theme="light"] [class*="text-amber-3"],
 html[data-theme="light"] [class*="text-amber-4"] {
-  color: #b45309 !important;
+  color: #92400e !important;
+}
+
+/* slate-950/50 over the light page is mid-gray, too close to the dark teal remap. */
+html[data-theme="light"] tr.bg-slate-950\/50 {
+  background-color: #e7eef5 !important;
 }
 html[data-theme="light"] .text-emerald-300,
 html[data-theme="light"] .text-emerald-400,

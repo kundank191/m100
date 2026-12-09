@@ -5,9 +5,10 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Shield } from 'lucide-react';
+import { Linkedin, Shield } from 'lucide-react';
 import Logo from '@/components/Logo';
 import { getPostsSorted } from '@/data/blogData';
+import { LINKEDIN_URL } from '@/lib/site';
 
 const PRODUCTS = [
   { href: '/products/pgpulse', label: 'PGPulse' },
@@ -38,6 +39,15 @@ export default function Footer() {
                 contact@mach100.in
               </a>
             </div>
+            <a
+              href={LINKEDIN_URL}
+              className="inline-flex items-center gap-2 text-[11px] font-mono text-slate-300 hover:text-teal-400 transition-colors"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <Linkedin className="w-3.5 h-3.5 text-teal-400 shrink-0" aria-hidden="true" />
+              LinkedIn
+            </a>
           </div>
 
           <div className="space-y-3">
@@ -49,9 +59,14 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="/#proof" className="hover:text-teal-400 transition-colors">
+                <Link href="/products" className="hover:text-teal-400 transition-colors">
+                  Products
+                </Link>
+              </li>
+              <li>
+                <Link href="/case-studies" className="hover:text-teal-400 transition-colors">
                   Case Studies
-                </a>
+                </Link>
               </li>
               <li>
                 <Link href="/about" className="hover:text-teal-400 transition-colors">

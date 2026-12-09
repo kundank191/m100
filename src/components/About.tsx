@@ -6,6 +6,8 @@
 import React from 'react';
 import Link from 'next/link';
 import { PROOF_ITEMS } from '@/data/proofData';
+import { VANVEDA_FARM, farmLead } from '@/data/vanvedaFarm';
+import RituFace from '@/components/RituFace';
 
 const ENGINEERING = [
   {
@@ -19,6 +21,8 @@ const ENGINEERING = [
 ];
 
 export default function About() {
+  const cover = VANVEDA_FARM.shots[0];
+
   return (
     <section id="about" className="relative pt-28 sm:pt-32 pb-16 sm:pb-24 overflow-hidden bg-[#070b14]">
       <div className="absolute top-1/3 left-1/4 w-[300px] h-[300px] ambient-glow-cyan opacity-20 -z-10 pointer-events-none" />
@@ -36,10 +40,12 @@ export default function About() {
             that reply to leads and handle rent, ledgers, payouts, and the daily work.
           </p>
           <p className="mt-4 text-base text-slate-300 leading-relaxed">
-            Led by an Ex-DoorDash engineer who took Mylo from 20 to 1,000+ orders a day. Live in production, not a
-            slide deck.
+            Led by an Ex-DoorDash engineer who took Mylo from 20 to 1,000+ orders a day. Ritu Sharma leads the ads.
+            Live in production, not a slide deck.
           </p>
         </div>
+
+        <RituFace compact />
 
         <div className="mt-14 sm:mt-16">
           <h2 className="text-xl sm:text-2xl font-bold font-display text-white tracking-tight">Achievements</h2>
@@ -55,6 +61,26 @@ export default function About() {
               </article>
             ))}
           </div>
+          <Link
+            href={VANVEDA_FARM.href}
+            className="mt-8 flex flex-col sm:flex-row sm:items-center overflow-hidden rounded-2xl glass-panel glass-panel-hover"
+          >
+            <img
+              src={cover.src}
+              alt=""
+              width={cover.width}
+              height={cover.height}
+              className="w-full sm:w-72 h-auto bg-white"
+            />
+            <span className="p-6">
+              <span className="text-xs font-mono font-bold uppercase tracking-[0.14em] text-teal-400">
+                Hero customer
+              </span>
+              <span className="mt-2 block text-xl font-bold font-display text-white">{VANVEDA_FARM.name}</span>
+              <span className="mt-2 block text-base text-slate-300 leading-relaxed">{farmLead()}</span>
+              <span className="mt-4 inline-flex text-sm font-semibold text-teal-400">Read the case study</span>
+            </span>
+          </Link>
         </div>
 
         <div className="mt-14 sm:mt-16 max-w-3xl">
@@ -71,7 +97,7 @@ export default function About() {
           </div>
           <Link
             href="/#contact"
-            className="mt-8 inline-flex items-center rounded-full bg-white px-6 py-3 text-sm font-bold text-slate-950 shadow-xl shadow-white/5 hover:bg-teal-50 transition-colors"
+            className="mt-8 inline-flex items-center rounded-full bg-teal-400 px-6 py-3 text-sm font-bold text-slate-950 shadow-xl shadow-teal-400/20 hover:bg-teal-300 transition-colors"
           >
             Book an audit
           </Link>
