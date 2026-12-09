@@ -33,10 +33,11 @@ export default function Hero() {
 
           <h1
             id="hero-heading"
-            className="text-4xl sm:text-5xl lg:text-6xl font-extrabold font-sans tracking-tight text-white leading-[1.05] mb-5"
+            className="text-center text-[calc(2.25rem*1.05)] sm:text-[calc(3rem*1.05)] lg:text-[calc(3.75rem*1.05)] font-extrabold font-sans tracking-tight text-white leading-[1.1] mb-8"
           >
-            More Enquiries,
-            <span className="block">More Bookings and More Customers.</span>
+            <span className="block">More Enquiries.</span>
+            <span className="block">More Bookings.</span>
+            <span className="block">More Customers.</span>
           </h1>
 
           <p
