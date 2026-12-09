@@ -357,7 +357,7 @@ export default function Contact() {
                   id="contact-submit-btn"
                   disabled={submitState === 'loading' || submitState === 'success'}
                   aria-label={submitState === 'success' ? 'Response recorded' : 'Book an audit'}
-                  className={`w-full py-4 rounded-full bg-white text-slate-950 font-bold text-xs tracking-wider uppercase hover:bg-teal-50 hover:scale-[1.01] transition-all duration-200 cursor-pointer flex items-center justify-center space-x-2 shadow-lg shadow-white/5 disabled:hover:scale-100 ${
+                  className={`w-full py-4 rounded-full bg-teal-400 text-slate-950 font-bold text-xs tracking-wider uppercase hover:bg-teal-300 hover:scale-[1.01] transition-all duration-200 cursor-pointer flex items-center justify-center space-x-2 shadow-lg shadow-teal-400/20 disabled:hover:scale-100 ${
                     submitState === 'loading' ? 'opacity-60 cursor-wait' : 'disabled:opacity-100 disabled:cursor-default'
                   }`}
                 >

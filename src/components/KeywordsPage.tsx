@@ -176,13 +176,13 @@ export default function KeywordsPage() {
       <div className="flex flex-wrap gap-3">
         <Link
           href="/blog"
-          className="px-5 py-2.5 rounded-full border border-white/10 text-xs font-semibold text-slate-300 hover:text-teal-400 hover:border-teal-500/30"
+          className="px-5 py-2.5 rounded-full border border-teal-400/50 text-xs font-semibold text-teal-400 hover:bg-teal-400/10"
         >
           Write from blog topics
         </Link>
         <Link
           href="/#contact-section"
-          className="px-5 py-2.5 rounded-full bg-teal-500 text-slate-950 text-xs font-bold hover:bg-teal-400"
+          className="px-5 py-2.5 rounded-full bg-teal-400 text-slate-950 text-xs font-bold hover:bg-teal-300"
         >
           Need SEO-ready content shipped?
         </Link>

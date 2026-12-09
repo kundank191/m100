@@ -97,7 +97,7 @@ export default function About() {
           </div>
           <Link
             href="/#contact"
-            className="mt-8 inline-flex items-center rounded-full bg-white px-6 py-3 text-sm font-bold text-slate-950 shadow-xl shadow-white/5 hover:bg-teal-50 transition-colors"
+            className="mt-8 inline-flex items-center rounded-full bg-teal-400 px-6 py-3 text-sm font-bold text-slate-950 shadow-xl shadow-teal-400/20 hover:bg-teal-300 transition-colors"
           >
             Book an audit
           </Link>

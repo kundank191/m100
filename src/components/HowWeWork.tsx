@@ -56,7 +56,7 @@ export default function HowWeWork() {
             </ol>
             <a
               href="#contact"
-              className="mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-white px-8 py-4 text-sm font-bold tracking-wide text-slate-950 shadow-xl shadow-white/5 hover:bg-teal-50 transition-colors"
+              className="mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-teal-400 px-8 py-4 text-sm font-bold tracking-wide text-slate-950 shadow-xl shadow-teal-400/20 hover:bg-teal-300 transition-colors"
             >
               Book an audit
               <ArrowRight className="w-4 h-4 text-slate-950" aria-hidden="true" />

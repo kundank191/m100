@@ -512,14 +512,31 @@ html[data-theme="light"] .hover\:bg-teal-400:hover {
 }
 
 html[data-theme="light"] button.bg-teal-500,
-html[data-theme="light"] a.bg-teal-500 {
+html[data-theme="light"] a.bg-teal-500,
+html[data-theme="light"] button.bg-teal-400,
+html[data-theme="light"] a.bg-teal-400 {
+  color: #ffffff !important;
+}
+
+html[data-theme="light"] button.bg-teal-400,
+html[data-theme="light"] a.bg-teal-400 {
+  background-color: var(--accent) !important;
+}
+
+html[data-theme="light"] a.hover\:bg-teal-300:hover,
+html[data-theme="light"] button.hover\:bg-teal-300:hover {
+  background-color: var(--accent-strong) !important;
   color: #ffffff !important;
 }
 
 html[data-theme="light"] button.bg-teal-500 .text-slate-950,
 html[data-theme="light"] a.bg-teal-500 .text-slate-950,
 html[data-theme="light"] button.bg-teal-500 svg,
-html[data-theme="light"] a.bg-teal-500 svg {
+html[data-theme="light"] a.bg-teal-500 svg,
+html[data-theme="light"] button.bg-teal-400 .text-slate-950,
+html[data-theme="light"] a.bg-teal-400 .text-slate-950,
+html[data-theme="light"] button.bg-teal-400 svg,
+html[data-theme="light"] a.bg-teal-400 svg {
   color: #ffffff !important;
 }
 

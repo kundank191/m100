@@ -81,7 +81,7 @@ export default function Navbar() {
                 id="nav-cta-button"
                 href="/#contact"
                 onClick={(event) => handleNavClick(event, '/#contact')}
-                className="px-5 py-2 rounded-full bg-white text-slate-950 text-xs font-bold hover:bg-teal-50 transition-colors duration-150 shadow-md shadow-white/5"
+                className="px-5 py-2 rounded-full bg-teal-400 text-slate-950 text-xs font-bold hover:bg-teal-300 transition-colors duration-150 shadow-md shadow-teal-400/20"
               >
                 Book an audit
               </Link>
@@ -127,7 +127,7 @@ export default function Navbar() {
               id="mobile-nav-cta-button"
               href="/#contact"
               onClick={(event) => handleNavClick(event, '/#contact')}
-              className="block w-full py-3 rounded-lg bg-gradient-to-r from-teal-500 to-teal-700 text-slate-950 text-sm font-semibold text-center hover:from-teal-400 hover:to-teal-600 transition-colors"
+              className="block w-full py-3 rounded-lg bg-teal-400 text-slate-950 text-sm font-semibold text-center hover:bg-teal-300 transition-colors"
             >
               Book an audit
             </Link>

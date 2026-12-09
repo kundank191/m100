@@ -127,7 +127,7 @@ export default function ProductDetailComponent({ product }: ProductDetailProps) 
                   href={product.demoUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full py-4 rounded-full bg-white text-slate-950 font-bold text-sm tracking-wide shadow-xl shadow-white/5 hover:bg-teal-50 hover:scale-[1.01] transition-all duration-200 cursor-pointer inline-flex items-center justify-center gap-2"
+                  className="w-full py-4 rounded-full bg-teal-400 text-slate-950 font-bold text-sm tracking-wide shadow-xl shadow-teal-400/20 hover:bg-teal-300 hover:scale-[1.01] transition-all duration-200 cursor-pointer inline-flex items-center justify-center gap-2"
                 >
                   <span>Open Live Demo</span>
                   <ExternalLink className="w-4 h-4" />
@@ -145,7 +145,7 @@ export default function ProductDetailComponent({ product }: ProductDetailProps) 
                     setContactPrefill(prefillForProduct(product.id));
                     router.push('/#contact-section');
                   }}
-                  className="w-full py-4 rounded-full bg-white text-slate-950 font-bold text-sm tracking-wide shadow-xl shadow-white/5 hover:bg-teal-50 hover:scale-[1.01] transition-all duration-200 cursor-pointer inline-flex items-center justify-center gap-2"
+                  className="w-full py-4 rounded-full bg-teal-400 text-slate-950 font-bold text-sm tracking-wide shadow-xl shadow-teal-400/20 hover:bg-teal-300 hover:scale-[1.01] transition-all duration-200 cursor-pointer inline-flex items-center justify-center gap-2"
                 >
                   <span>Request Demo / Access</span>
                   <ArrowRight className="w-4 h-4" />
